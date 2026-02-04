@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Pages 公開手順書</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+        }
+        .prose h2 {
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 0.5rem;
+        }
+        .step-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            background-color: #2563eb;
+            color: white;
+            border-radius: 9999px;
+            font-weight: bold;
+            margin-right: 0.75rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen py-8 px-4">
+
+    <div class="max-w-3xl mx-auto bg-white shadow-xl rounded-xl overflow-hidden">
+        
+        <!-- Header -->
+        <header class="bg-slate-900 text-white p-8">
+            <div class="flex items-center gap-4 mb-2">
+                <i class="fab fa-github text-4xl"></i>
+                <h1 class="text-2xl md:text-3xl font-bold">GitHub Pages 公開手順書</h1>
+            </div>
+            <p class="text-slate-300 ml-1">作成したHTMLファイルを、インターネット上に無料で公開する手順のまとめ。</p>
+        </header>
+
+        <!-- Content -->
+        <div class="p-6 md:p-10 space-y-12">
+
+            <!-- Step 1 -->
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center">
+                    <span class="step-badge">1</span> 事前準備
+                </h2>
+                <div class="pl-4 md:pl-11 space-y-4">
+                    <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4">
+                        <p class="font-bold text-yellow-800 mb-1">最重要ポイント</p>
+                        <p class="text-sm text-yellow-700">
+                            公開したいHTMLファイルのファイル名を 
+                            <code class="bg-white px-2 py-1 rounded border border-yellow-200 font-bold text-red-600">index.html</code> 
+                            に変更してください。
+                        </p>
+                        <p class="text-xs text-yellow-600 mt-1">※ これを行わないと、URLにアクセスしてもページが表示されません。</p>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 ml-2">
+                        <li>画像ファイルなどがある場合は、すべて同じフォルダにまとめておきます。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Step 2 -->
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center">
+                    <span class="step-badge">2</span> GitHubリポジトリの作成
+                </h2>
+                <div class="pl-4 md:pl-11">
+                    <ol class="list-decimal list-outside ml-5 space-y-3 text-gray-700">
+                        <li>
+                            <a href="https://github.com/" target="_blank" class="text-blue-600 hover:underline font-medium">GitHub</a> にログインします。
+                        </li>
+                        <li>
+                            画面右上の「<i class="fas fa-plus bg-gray-200 p-1 rounded text-xs"></i>」アイコンをクリックし、「<strong>New repository</strong>」を選択します。
+                        </li>
+                        <li>
+                            <strong>Repository name</strong>（リポジトリ名）を入力します。<br>
+                            <span class="text-sm text-gray-500">例: <code>mnist-demo</code> （半角英数字とハイフンのみ使用可）</span>
+                        </li>
+                        <li>
+                            <strong>Public/Private</strong> の設定で、必ず「<strong class="text-green-600">Public</strong>」を選択します。<br>
+                            <span class="text-xs text-gray-500">※ 無料プランで公開するには Public である必要があります。</span>
+                        </li>
+                        <li>
+                            ページ一番下の「<strong>Create repository</strong>」ボタンをクリックします。
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Step 3 -->
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center">
+                    <span class="step-badge">3</span> ファイルのアップロード
+                </h2>
+                <div class="pl-4 md:pl-11">
+                    <p class="text-gray-600 mb-3">リポジトリ作成直後の画面で操作します。</p>
+                    <ol class="list-decimal list-outside ml-5 space-y-3 text-gray-700">
+                        <li>
+                            画面中央付近にあるリンク「<strong>uploading an existing file</strong>」をクリックします。<br>
+                            <span class="text-xs text-gray-500 bg-gray-100 p-1 rounded inline-block mt-1">
+                                <i class="fas fa-info-circle"></i> 見つからない場合: 画面上部の「Code」タブ → 「Add file」ボタン → 「Upload files」
+                            </span>
+                        </li>
+                        <li>
+                            PC上にある <code>index.html</code>（および関連ファイル）を、ブラウザの枠内に<strong>ドラッグ＆ドロップ</strong>します。
+                        </li>
+                        <li>
+                            ファイルがリストに表示されたら、下の方にある「<strong class="text-green-600">Commit changes</strong>」ボタンをクリックして保存します。
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Step 4 -->
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center">
+                    <span class="step-badge">4</span> 公開設定 (Pages)
+                </h2>
+                <div class="pl-4 md:pl-11">
+                    <ol class="list-decimal list-outside ml-5 space-y-3 text-gray-700">
+                        <li>リポジトリ画面の上部メニューにある「<strong>Settings</strong>」タブをクリックします。</li>
+                        <li>左側のメニューバーを下にスクロールし、「<strong>Pages</strong>」をクリックします。</li>
+                        <li>
+                            「<strong>Build and deployment</strong>」セクションの「<strong>Branch</strong>」設定を見つけます。
+                        </li>
+                        <li>
+                            「None」になっているプルダウンメニューを「<strong>main</strong>」（または <code>master</code>）に変更します。
+                        </li>
+                        <li>右側の「<strong>Save</strong>」ボタンをクリックします。</li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Step 5 -->
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center">
+                    <span class="step-badge">5</span> 公開確認
+                </h2>
+                <div class="pl-4 md:pl-11">
+                    <ol class="list-decimal list-outside ml-5 space-y-3 text-gray-700">
+                        <li>
+                            設定を保存したら、<strong>1〜2分ほど待ちます</strong>。<br>
+                            <span class="text-xs text-gray-500">※ 反映に少し時間がかかります。</span>
+                        </li>
+                        <li>
+                            同じ画面（Settings > Pages）をブラウザの更新ボタンで<strong>リロード（再読み込み）</strong>します。
+                        </li>
+                        <li>
+                            画面上部に「<strong class="text-green-600 bg-green-50 px-2 py-1 rounded">Your site is live at...</strong>」というメッセージと共にURLが表示されます。
+                        </li>
+                        <li>そのURLをクリックして、ページが正しく表示されれば完了です！</li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Update Guide -->
+            <section class="mt-12 bg-blue-50 border border-blue-200 rounded-lg p-6">
+                <h3 class="text-lg font-bold text-blue-800 mb-4 flex items-center gap-2">
+                    <i class="fas fa-sync-alt"></i> 補足：ページを更新したいとき
+                </h3>
+                <div class="space-y-4 text-blue-900 text-sm md:text-base">
+                    <ol class="list-decimal list-outside ml-5 space-y-3">
+                        <li>手元のPCで <code>index.html</code> を修正して上書き保存します。</li>
+                        <li>GitHubのリポジトリ画面（Codeタブ）に戻ります。</li>
+                        <li>
+                            ファイル一覧の上にある<strong>「Go to file」</strong>ボタンを探してください。<br>
+                            そのすぐ右横にある<strong class="bg-white px-2 py-0.5 rounded border border-blue-200 text-gray-600">四角い「＋」アイコン</strong>をクリックします。<br>
+                            <span class="text-xs opacity-75 mt-1 block">※ 画面右上のヘッダーにある「＋」ではありません。緑色の「Code」ボタンの左隣です。</span>
+                        </li>
+                        <li>表示されるメニューから「<strong>Upload files</strong>」を選択します。</li>
+                        <li>修正した <code>index.html</code> を再度ドラッグ＆ドロップし、「Commit changes」で保存します。</li>
+                        <li>数分待つと、自動的に公開サイトも新しい内容に更新されます。</li>
+                    </ol>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-gray-100 p-6 text-center text-gray-500 text-sm border-t border-gray-200">
+            <p>GitHub Pages Deployment Guide</p>
+        </footer>
+    </div>
+
+</body>
+</html>
